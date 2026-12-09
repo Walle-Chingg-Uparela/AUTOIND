@@ -2,7 +2,7 @@ Hi again! , did you know that Klemsan EMD SERIES  devices can be conected to oth
 ---
 
 <a>
-  <img src="https://github.com/Walle-Chingg-Uparela/Walle-Chingg-Uparela/blob/main/WalterChingg.jpg" width="800"/>
+  <img src="https://github.com/Walle-Chingg-Uparela/AUTOIND/blob/main/Media/IMG1.jpg" width="800"/>
 </a>
 
 ---
