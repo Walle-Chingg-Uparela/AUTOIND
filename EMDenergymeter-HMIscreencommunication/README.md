@@ -1,4 +1,6 @@
-Hi again! , did you know that Klemsan EMD SERIES  devices can be conected to others with RS-485 protocol with Modbus-RTU? , well, this can be useful when you have the energy meter in the aplication and it becomes necessesary to extract the data, you don´t even have to replace it for  a Dataloger , you can make it using the EMD  and a HMI screen, in this case we'll use a xinje TS3 HMI screen to show the improvement in visualization and also the posibility of export the data for the preparation of reports or the creation of metrics.
+Hi again! Did you know that Klemsan EMD Series devices can be connected to other devices using the RS-485 protocol with Modbus RTU? Well, this can be really useful when you already have an energy meter in your application and need to extract data from it. You don't even have to replace it with a data logger. You can do it using the EMD and an HMI screen.
+
+In this case, we'll use a Xinje TS3 HMI to demonstrate the improvement in data visualization, as well as the possibility of exporting the data for report generation or creating performance metrics.
 ---
 
 <a>
