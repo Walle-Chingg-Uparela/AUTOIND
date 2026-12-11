@@ -11,4 +11,4 @@ In this case, we'll use a Xinje TS3 HMI to demonstrate the improvement in data v
 
 ---
 
-Having said that, let's get through the info , here you will have to options to see the content in English or Spanish.
+Having said that, let's get through the info , here you will have two options to see the content in English or Spanish.
